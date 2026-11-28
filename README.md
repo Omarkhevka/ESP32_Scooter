@@ -91,10 +91,4 @@ Constants at the top of the sketch:
 - SmartESC_STM32_v3, open firmware for the Xiaomi ESC that works with the stock dashboard: https://github.com/Koxx3/SmartESC_STM32_v3
 - Xiaomi M365 packet protocol notes: https://github.com/etransport/ninebot-docs/wiki/protocol
 
-## License
 
-[TODO: choose a license, for example MIT or GPL-3.0]
-
-## Disclaimer
-
-Not affiliated with Xiaomi. Modifying a scooter's drive electronics can make it unsafe or illegal to ride on public roads in your country. You are responsible for what you build and ride.
